@@ -63,7 +63,7 @@ LEASE_MINUTES = 15          # no ping for 15 min -> task goes back to PENDING (s
 WEBAPP_REFRESH_SECONDS = 20 * 60   # main server refreshes the web app URL in the DB
 
 # server 1 only: should the main server also download/upload (like a worker)?  1 = yes, 0 = no
-RUN_WORKER_ON_MAIN = _env("RUN_WORKER_ON_MAIN", "1") == "1"
+RUN_WORKER_ON_MAIN = _env("RUN_WORKER_ON_MAIN", "1") == "0"
 
 # If ADMIN_IDS is set, only those users (and SOURCE_CHANNEL) can use commands
 ADMIN_IDS = [int(x) for x in _env("ADMIN_IDS", "").replace(" ", "").split(",") if x]
